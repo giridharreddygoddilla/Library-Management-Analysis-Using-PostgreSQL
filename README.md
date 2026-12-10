@@ -12,7 +12,7 @@ The project covers book circulation, member activity, overdue books, employee pe
 
 - **Database:** PostgreSQL
 - **SQL Environment:** pgAdmin 4
-- **Language:** SQL, PL/pgSQL
+- **Language:** SQL
 - **Version Control:** Git & GitHub
 
 ## Database Structure
@@ -76,6 +76,25 @@ This demonstrates how PostgreSQL can enforce business rules and automate databas
 - Rental revenue is estimated using the current book rental price and issue records.
 
 **Analytical limitation:** Revenue is an estimate rather than actual collected income, because the project does not include a payment transaction table. Book availability is tracked at ISBN level rather than by individual physical copy.
+
+
+## Repository Structure
+
+```text
+Library-Management-Analysis-Using-PostgreSQL/
+│
+├── Data/
+│   └── books.csv
+│   └── branch.csv
+│   └── employees.csv
+│   └── issued_status.csv
+│   └── members.csv
+│   └── return_status.csv
+├── SQL Analysis/
+│   └── library_management_analysis.sql
+├── LICENSE
+└── README.md
+```
 
 ## How to Run
 
